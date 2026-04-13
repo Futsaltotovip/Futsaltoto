@@ -8,11 +8,11 @@
     <script async src="https://cdn.ampproject.org/v0.js"></script>
     <title>Slot Depo 5K : Hiburan Dengan Modal Hemat dengan Minimal Deposit 5000</title>
     <meta name="description" content="Memperkenalkan slot depo 5k hiburan modal hemat dengan minimal deposit 5000 proses kilat via dana engine terbaik untuk peluang menang lebih besar.">
-	<meta name="google-site-verification" content="LYy_OlKimL7OOZKWPX4Du_JMhrfcjsaPiam9mGw1a-I" />
-    <link rel="canonical" href="https://futsaltoto.site/">
+	<link rel="canonical" href="https://futsaltoto.site/">
     <link rel="icon" type="image/png" href="https://i.postimg.cc/26NR411W/logo-futsal-ee-removebg-preview.png" sizes="16x16">
     <link rel="preload" as="image" href="https://i.postimg.cc/V6dQM5P3/promo-121.png">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Rajdhani:wght@500;700&family=Orbitron:wght@600&display=swap" rel="stylesheet">
+	<meta name="google-site-verification" content="LYy_OlKimL7OOZKWPX4Du_JMhrfcjsaPiam9mGw1a-I" />
     
     <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style>
     <noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
