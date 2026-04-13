@@ -8,7 +8,8 @@
     <script async src="https://cdn.ampproject.org/v0.js"></script>
     <title>Slot Depo 5K : Hiburan Dengan Modal Hemat dengan Minimal Deposit 5000</title>
     <meta name="description" content="Memperkenalkan slot depo 5k hiburan modal hemat dengan minimal deposit 5000 proses kilat via dana engine terbaik untuk peluang menang lebih besar.">
-    <link rel="canonical" href="https://cn-shoptk.it.com/">
+	<meta name="google-site-verification" content="LYy_OlKimL7OOZKWPX4Du_JMhrfcjsaPiam9mGw1a-I" />
+    <link rel="canonical" href="https://futsaltoto.site/">
     <link rel="icon" type="image/png" href="https://i.postimg.cc/26NR411W/logo-futsal-ee-removebg-preview.png" sizes="16x16">
     <link rel="preload" as="image" href="https://i.postimg.cc/V6dQM5P3/promo-121.png">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Rajdhani:wght@500;700&family=Orbitron:wght@600&display=swap" rel="stylesheet">
